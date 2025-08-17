@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShoeCo - Your Go-To Shoe Store</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+  <header>
+    <div class="logo" id="desktop-nav">
+        <a href="#hero">ShoeCo</a>
+    </div>
+    <nav class="desktop-nav">
+        <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#shop">Shop</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    
+    <!-- ✅ Moved OUTSIDE cart -->
+    <div class="hamburger-menu" id="hamburger-menu" aria-label="Toggle navigation menu">
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+    </div>
+    <div class="header-icons">
+        <div class="cart-icon-container">
+            <button class="cart-icon" id="cart-icon" aria-label="Shopping Cart">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-counter">0</span>
+            </button>
+            <div class="cart-dropdown" id="cart-dropdown">
+                <h3>Your Cart</h3>
+                <div class="cart-items">
+                    <p class="empty-cart-message">Your cart is empty.</p>
+                </div>
+                <div class="cart-total">
+                    <p>Total: $<span class="cart-total">0.00</span></p>
+                    <button class="checkout-button">Checkout</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-nav">
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#shop">Shop</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+  <main>
+      
+      <section id="hero" class="hero-section">
+        
+          <div class="hero-content">
+              <h1>Step Up Your Style</h1>
+              <p>Discover the perfect pair for every journey. Quality, comfort, and style in every step.</p>
+              <a href="#shop" class="btn primary-btn">Shop Now</a>
+          </div>
+      </section>
+      <section id="shop" class="product-grid-section">
+          <h2 class="section-title">Collection</h2>
+          <div class="product-grid">
+              <div class="product-card" data-id="1" data-name="CloudRunner X" data-price="120.00" data-image="/placeholder.svg?height=300&width=300">
+                <img src="AirJordan1_Fragment_TravisScott/6118481840491840700_120.jpg" alt="Stylish Running Shoes">
+                <a href="product1.html" class="product-link">
+                <h3>Air Jordan 1 x Travis Scott..</h3>
+                </a>
+                  <p class="price">$120.00</p>
+                  <button class="btn add-to-cart-btn">Add to Cart</button>
+              </div>
+           
+            
+              <div class="product-card" data-id="2" data-name="Urban Stride" data-price="85.00" data-image="/placeholder.svg?height=300&width=300">
+                  <img src="Air Jordan 1 Retro High OG SP Travis Scott Mocha/6118481840491840707_120.jpg" alt="Classic White Sneakers">
+                  <a href="product2.html" class="product-link">
+                  <h3>Air Jordan 1 Retro High..</h3>
+                  </a>
+                  <p class="price">€1.512</p>
+                  <button class="btn add-to-cart-btn">Add to Cart</button>
+              </div>
+              <div class="product-card" data-id="3" data-name="HoopMaster Pro" data-price="150.00" data-image="/placeholder.svg?height=300&width=300">
+                  <img src="P3-Nike Air Force 1 Low NOCTA Drake Certified Lover Boy/6118481840491840713_120.jpg" alt="High-Top Basketball Shoes">
+                  <a href="product3.html" class="product-link">
+                  <h3>Nike Air Force 1..</h3>
+                  </a>
+                  <p class="price">€391,91</p>
+                  <button class="btn add-to-cart-btn">Add to Cart</button>
+              </div>
+              <div class="product-card" data-id="4" data-name="TrailBlazer Boots" data-price="110.00" data-image="/placeholder.svg?height=300&width=300">
+                  <img src="p4-Nike Air Force 1 Low Supreme Black/6118481840491840717_120.jpg" alt="Rugged Hiking Boots">
+                  <a href="product4.html" class="product-link">
+                  <h3>Nike Air Force 1..</h3>
+                  </a>
+                  <p class="price">€380,00</p>
+                  <button class="btn add-to-cart-btn">Add to Cart</button>
+              </div>
+              <div class="product-card" data-id="5" data-name="Executive Loafers" data-price="95.00" data-image="/placeholder.svg?height=300&width=300">
+                  <img src="p5-Air Jordan Flight Court Who Decides War Coconut Milk/6118481840491840734_120.jpg" alt="Elegant Leather Dress Shoes">
+                  <a href="product5.html" class="product-link">
+                  <h3>Air Jordan Flight..</h3>
+                  </a>
+                  <p class="price">€270,00</p>
+                  <button class="btn add-to-cart-btn">Add to Cart</button>
+              </div>
+              <div class="product-card" data-id="6" data-name="BeachWalk Sandals" data-price="60.00" data-image="/placeholder.svg?height=300&width=300">
+                  <img src="p6-Air Jordan 4 RM SP Nigel Sylvester Driveway Grey/6118481840491840738_120.jpg" alt="Comfortable Summer Sandals">
+                  <a href="product6.html" class="product-link">
+                  <h3>Air Jordan 4 RM SP..</h3>
+                  </a>
+                  <p class="price">€187,64</p>
+                  <button class="btn add-to-cart-btn">Add to Cart</button>
+              </div>
+              <div class="product-card" data-id="7" data-name="Kid's Playtime" data-price="70.00" data-image="/placeholder.svg?height=300&width=300">
+                  <img src="p7-Nike Air Force 1 Low Protro Kobe Bryant x FC Barcelona Persian Violet/6118481840491840742_120.jpg" alt="Colorful Kids Sneakers">
+                <a href="product7.html" class="product-link">
+                  <h3>Nike Air Force 1 Low..</h3>
+                </a>
+                  <p class="price">$70.00</p>
+                  <button class="btn add-to-cart-btn">Add to Cart</button>
+              </div>
+              <div class="product-card" data-id="8" data-name="Evening Elegance" data-price="130.00" data-image="/placeholder.svg?height=300&width=300">
+                  <img src="images/Evening Elegance.jpg" alt="Sleek Black Heels">
+                  <h3>Evening Elegance</h3>
+                  <p class="price">$130.00</p>
+                  <button class="btn add-to-cart-btn">Add to Cart</button>
+              </div>
+          </div>
+      </section>
+
+
+      <section id="about" class="about-section">
+          <h2 class="section-title">About ShoeCo</h2>
+          <p>   At ShoeCo, we believe that the right pair of shoes can take you anywhere. We are passionate about providing our customers with high-quality, comfortable, and stylish footwear for every occasion. From athletic performance to everyday comfort and elegant evenings, our curated collection is designed to meet your needs and exceed your expectations. We are committed to exceptional customer service and helping you find your perfect fit.</p>
+      </section>
+
+      <section id="contact" class="contact-section">
+          <h2 class="section-title">Get in Touch</h2>
+          <form id="contact-form" class="contact-form">
+              <div class="form-group">
+                  <label for="name">Name:</label>
+                  <input type="text" id="name" name="name" required aria-required="true">
+                  <div class="error-message" id="name-error"></div>
+              </div>
+              <div class="form-group">
+                  <label for="email">Email:</label>
+                  <input type="email" id="email" name="email" required aria-required="true">
+                  <div class="error-message" id="email-error"></div>
+              </div>
+              <div class="form-group">
+                  <label for="message">Message:</label>
+                  <textarea id="message" name="message" rows="5" required aria-required="true"></textarea>
+                  <div class="error-message" id="message-error"></div>
+              </div>
+              <button type="submit" class="btn primary-btn">Send Message</button>
+              <div class="success-message" id="form-success"></div>
+          </form>
+      </section>
+  </main>
+
+  <footer>
+      <div class="footer-content">
+          <p>&copy; 2024 ShoeCo. All rights reserved.</p>
+          <div class="social-links">
+              <a href="#" aria-label="Facebook">Facebook</a>
+              <a href="#" aria-label="Twitter">Twitter</a>
+              <a href="#" aria-label="Instagram">Instagram</a>
+          </div>
+      </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
